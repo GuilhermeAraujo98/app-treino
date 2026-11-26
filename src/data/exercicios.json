@@ -1,0 +1,293 @@
+[
+  {
+    "id": "agachamento-livre",
+    "nome": "Agachamento livre",
+    "musculo": "Pernas e glúteos",
+    "series": 3,
+    "repeticoes": 12,
+    "dica": "Afaste os pés na largura dos ombros, leve o quadril para trás e flexione os joelhos mantendo o peito aberto e as costas neutras.",
+    "gif": "/gifs/agachamento-livre.gif",
+    "ativo": true
+  },
+  {
+    "id": "cadeira-abdutora",
+    "nome": "Cadeira abdutora",
+    "musculo": "Pernas e glúteos",
+    "series": 3,
+    "repeticoes": 15,
+    "dica": "Com as costas apoiadas, afaste as pernas contra a resistência sem dar impulso e retorne devagar, controlando o movimento.",
+    "gif": "/gifs/cadeira-abdutora.gif",
+    "ativo": true
+  },
+  {
+    "id": "leg-press",
+    "nome": "Leg press",
+    "musculo": "Pernas e glúteos",
+    "series": 3,
+    "repeticoes": 12,
+    "dica": "Mantenha as costas e o quadril apoiados no encosto; empurre a plataforma e desça até onde consiga sem tirar o quadril do banco, sem travar os joelhos.",
+    "gif": "/gifs/leg-press.gif",
+    "ativo": true
+  },
+  {
+    "id": "cadeira-extensora",
+    "nome": "Cadeira extensora",
+    "musculo": "Pernas e glúteos",
+    "series": 3,
+    "repeticoes": 12,
+    "dica": "Ajuste o apoio acima dos tornozelos, estenda os joelhos sem travá-los e volte lentamente à posição inicial.",
+    "gif": "/gifs/cadeira-extensora.gif",
+    "ativo": true
+  },
+  {
+    "id": "elevacao-pelvica",
+    "nome": "Elevação pélvica",
+    "musculo": "Pernas e glúteos",
+    "series": 3,
+    "repeticoes": 12,
+    "dica": "Com os pés apoiados e o queixo levemente recolhido, eleve o quadril contraindo os glúteos; pare antes de arquear a lombar e desça com controle.",
+    "gif": "/gifs/elevacao-pelvica.gif",
+    "ativo": true
+  },
+  {
+    "id": "panturrilha-em-pe",
+    "nome": "Panturrilha em pé",
+    "musculo": "Pernas e glúteos",
+    "series": 3,
+    "repeticoes": 15,
+    "dica": "Apoie a parte da frente dos pés, eleve os calcanhares o máximo confortável e desça lentamente alongando as panturrilhas.",
+    "gif": "/gifs/panturrilha-em-pe.gif",
+    "ativo": true
+  },
+  {
+    "id": "mesa-flexora",
+    "nome": "Mesa flexora",
+    "musculo": "Pernas e glúteos",
+    "series": 3,
+    "repeticoes": 12,
+    "dica": "Com o rolo posicionado acima dos calcanhares e o quadril apoiado, flexione os joelhos levando os calcanhares em direção aos glúteos e retorne devagar.",
+    "gif": "/gifs/mesa-flexora.gif",
+    "ativo": true
+  },
+  {
+    "id": "afundo",
+    "nome": "Afundo",
+    "musculo": "Pernas e glúteos",
+    "series": 3,
+    "repeticoes": 10,
+    "dica": "Dê um passo à frente, desça flexionando os dois joelhos com o tronco estável e empurre o chão para voltar; mantenha o joelho da frente alinhado ao pé.",
+    "gif": "/gifs/afundo.gif",
+    "ativo": true
+  },
+  {
+    "id": "stiff",
+    "nome": "Stiff",
+    "musculo": "Pernas e glúteos",
+    "series": 3,
+    "repeticoes": 10,
+    "dica": "Segure os pesos à frente das coxas, mantenha os joelhos levemente flexionados e leve o quadril para trás; desça com as costas neutras e suba contraindo os glúteos.",
+    "gif": "/gifs/stiff.gif",
+    "ativo": true
+  },
+  {
+    "id": "agachamento-hack",
+    "nome": "Agachamento hack",
+    "musculo": "Pernas e glúteos",
+    "series": 3,
+    "repeticoes": 12,
+    "dica": "Mantenha as costas apoiadas no encosto e os pés firmes na plataforma; flexione os joelhos alinhados aos pés e empurre para voltar sem travá-los.",
+    "gif": "/gifs/agachamento-hack.gif",
+    "ativo": true
+  },
+  {
+    "id": "agachamento-bulgaro",
+    "nome": "Agachamento búlgaro",
+    "musculo": "Pernas e glúteos",
+    "series": 3,
+    "repeticoes": 10,
+    "dica": "Apoie o pé de trás em um banco, posicione o pé da frente com estabilidade e desça flexionando o joelho da frente; mantenha o tronco firme e suba com controle.",
+    "gif": "/gifs/agachamento-bulgaro.gif",
+    "ativo": true
+  },
+  {
+    "id": "agachamento-sumo",
+    "nome": "Agachamento sumô",
+    "musculo": "Pernas e glúteos",
+    "series": 3,
+    "repeticoes": 12,
+    "dica": "Afaste os pés além da largura dos ombros com as pontas voltadas para fora; desça mantendo os joelhos na direção dos pés e o tronco firme, depois suba com controle.",
+    "gif": "/gifs/agachamento-sumo.gif",
+    "ativo": true
+  },
+  {
+    "id": "supino-maquina",
+    "nome": "Supino máquina",
+    "musculo": "Peito",
+    "series": 3,
+    "repeticoes": 12,
+    "dica": "Ajuste o banco para as alças ficarem na altura do peito; empurre à frente sem travar os cotovelos e retorne devagar, mantendo as costas apoiadas.",
+    "gif": "/gifs/supino-maquina.gif",
+    "ativo": true
+  },
+  {
+    "id": "supino-reto",
+    "nome": "Supino reto",
+    "musculo": "Peito",
+    "series": 3,
+    "repeticoes": 12,
+    "dica": "Empurre a barra para cima sem tirar as costas do banco.",
+    "gif": "/gifs/supino-reto.gif",
+    "ativo": true
+  },
+  {
+    "id": "supino-inclinado-com-halteres",
+    "nome": "Supino inclinado com halteres",
+    "musculo": "Peito",
+    "series": 3,
+    "repeticoes": 12,
+    "dica": "Deite no banco inclinado com os pés firmes no chão; empurre os halteres acima do peito sem bater um no outro e desça até uma amplitude confortável, controlando o movimento.",
+    "gif": "/gifs/supino-inclinado-com-halteres.gif",
+    "ativo": true
+  },
+  {
+    "id": "crucifixo-na-maquina",
+    "nome": "Crucifixo na máquina",
+    "musculo": "Peito",
+    "series": 3,
+    "repeticoes": 12,
+    "dica": "Abra os braços sem forçar o ombro e junte-os à frente do peito.",
+    "gif": "/gifs/crucifixo-na-maquina.gif",
+    "ativo": true
+  },
+  {
+    "id": "desenvolvimento-com-halteres",
+    "nome": "Desenvolvimento de ombro no banco com halteres",
+    "musculo": "Ombros",
+    "series": 3,
+    "repeticoes": 12,
+    "dica": "Sente-se com as costas apoiadas e os halteres na altura dos ombros; empurre-os para cima sem arquear a lombar e desça até a posição inicial com controle.",
+    "gif": "/gifs/desenvolvimento-com-halteres.gif",
+    "ativo": true
+  },
+  {
+    "id": "elevacao-lateral",
+    "nome": "Elevação lateral",
+    "musculo": "Ombros",
+    "series": 3,
+    "repeticoes": 12,
+    "dica": "Com um halter em cada mão e os cotovelos levemente flexionados, eleve os braços para os lados até a altura dos ombros; abaixe devagar sem balançar o tronco.",
+    "gif": "/gifs/elevacao-lateral.gif",
+    "ativo": true
+  },
+  {
+    "id": "puxada-frontal",
+    "nome": "Puxada alta",
+    "musculo": "Costas",
+    "series": 3,
+    "repeticoes": 12,
+    "dica": "Segure a barra um pouco além da largura dos ombros, incline levemente o tronco e puxe-a à frente até a parte superior do peito, levando os cotovelos para baixo; retorne devagar.",
+    "gif": "/gifs/puxada-frontal.gif",
+    "ativo": true
+  },
+  {
+    "id": "remada-baixa",
+    "nome": "Remada baixa",
+    "musculo": "Costas",
+    "series": 3,
+    "repeticoes": 12,
+    "dica": "Puxe o cabo em direção à barriga, mantendo as costas retas.",
+    "gif": "/gifs/remada-baixa.gif",
+    "ativo": true
+  },
+  {
+    "id": "remada-unilateral-com-halter",
+    "nome": "Remada unilateral com halter",
+    "musculo": "Costas",
+    "series": 3,
+    "repeticoes": 12,
+    "dica": "Apoie uma mão no banco e leve o halter em direção ao quadril.",
+    "gif": "/gifs/remada-unilateral-com-halter.gif",
+    "ativo": true
+  },
+  {
+    "id": "rosca-martelo",
+    "nome": "Rosca martelo",
+    "musculo": "Bíceps",
+    "series": 3,
+    "repeticoes": 12,
+    "dica": "Segure os halteres com as palmas voltadas uma para a outra; flexione os cotovelos sem movê-los para frente e abaixe os pesos devagar.",
+    "gif": "/gifs/rosca-martelo.gif",
+    "ativo": true
+  },
+  {
+    "id": "rosca-direta",
+    "nome": "Rosca direta com barra",
+    "musculo": "Bíceps",
+    "series": 3,
+    "repeticoes": 12,
+    "dica": "Segure a barra com as palmas voltadas para cima e os cotovelos junto ao tronco; flexione os braços sem balançar o corpo e desça com controle.",
+    "gif": "/gifs/rosca-direta.gif",
+    "ativo": true
+  },
+  {
+    "id": "triceps-frances-halter",
+    "nome": "Tríceps francês com halter",
+    "musculo": "Tríceps",
+    "series": 3,
+    "repeticoes": 12,
+    "dica": "Sentado ou em pé, segure um halter acima da cabeça; flexione os cotovelos para baixar o peso atrás da cabeça e estenda os braços sem abrir demais os cotovelos.",
+    "gif": "/gifs/triceps-frances-halter.gif",
+    "ativo": true
+  },
+  {
+    "id": "triceps-na-polia",
+    "nome": "Tríceps pulley com corda",
+    "musculo": "Tríceps",
+    "series": 3,
+    "repeticoes": 12,
+    "dica": "Mantenha os cotovelos junto ao corpo; empurre a corda para baixo até estender os braços e afaste as pontas no final, depois retorne devagar.",
+    "gif": "/gifs/triceps-na-polia.gif",
+    "ativo": true
+  },
+  {
+    "id": "remada-sentada-maquina-aberta",
+    "nome": "Remada sentada na máquina (pegada aberta)",
+    "musculo": "Costas",
+    "series": 3,
+    "repeticoes": 12,
+    "dica": "Sente-se com o peito apoiado quando houver suporte, segure as alças com pegada aberta e puxe os cotovelos para trás; retorne sem arredondar as costas.",
+    "gif": "/gifs/remada-sentada-maquina-aberta.gif",
+    "ativo": true
+  },
+  {
+    "id": "remada-cabo-fechada",
+    "nome": "Remada sentada com cabo (pegada fechada)",
+    "musculo": "Costas",
+    "series": 3,
+    "repeticoes": 12,
+    "dica": "Sente-se com o tronco ereto, segure o puxador fechado e traga-o em direção ao abdômen mantendo os cotovelos próximos ao corpo; estenda os braços devagar.",
+    "gif": "/gifs/remada-cabo-fechada.gif",
+    "ativo": true
+  },
+  {
+    "id": "prancha",
+    "nome": "Prancha",
+    "musculo": "Abdômen",
+    "series": 3,
+    "repeticoes": 20,
+    "unidade": "s",
+    "dica": "Apoie antebraços e pontas dos pés, com o corpo reto como uma tábua.",
+    "gif": "/gifs/prancha.gif",
+    "ativo": true
+  },
+  {
+    "id": "abdominal-tradicional",
+    "nome": "Abdominal tradicional",
+    "musculo": "Abdômen",
+    "series": 3,
+    "repeticoes": 15,
+    "dica": "Deitado, joelhos dobrados; suba o tronco sem puxar o pescoço.",
+    "gif": "/gifs/abdominal-tradicional.gif",
+    "ativo": true
+  }
+]

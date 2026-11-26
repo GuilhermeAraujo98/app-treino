@@ -1,0 +1,43 @@
+[
+  {
+    "id": "a",
+    "letra": "A",
+    "titulo": "Pernas e glúteos",
+    "duracao": "cerca de 30 min",
+    "exercicios": [
+      "cadeira-abdutora",
+      "mesa-flexora",
+      "cadeira-extensora",
+      "panturrilha-em-pe",
+      "stiff",
+      "leg-press"
+    ]
+  },
+  {
+    "id": "b",
+    "letra": "B",
+    "titulo": "Bíceps e costas",
+    "duracao": "cerca de 35 min",
+    "exercicios": [
+      "rosca-martelo",
+      "rosca-direta",
+      "remada-sentada-maquina-aberta",
+      "puxada-frontal",
+      "remada-cabo-fechada"
+    ]
+  },
+  {
+    "id": "c",
+    "letra": "C",
+    "titulo": "Ombro, peito e tríceps",
+    "duracao": "cerca de 35 min",
+    "exercicios": [
+      "supino-maquina",
+      "supino-inclinado-com-halteres",
+      "desenvolvimento-com-halteres",
+      "elevacao-lateral",
+      "triceps-frances-halter",
+      "triceps-na-polia"
+    ]
+  }
+]

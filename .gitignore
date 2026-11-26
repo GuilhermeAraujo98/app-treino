@@ -1,0 +1,16 @@
+# dependências
+node_modules
+
+# build do Next.js
+.next
+out
+
+# Vercel
+.vercel
+
+# arquivos gerados / locais
+next-env.d.ts
+*.tsbuildinfo
+.env*.local
+.DS_Store
+npm-debug.log*

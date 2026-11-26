@@ -1,0 +1,7 @@
+Coloque aqui os GIFs dos exercícios.
+
+Cada arquivo deve ter o mesmo nome do "id" do exercício em src/data/exercicios.json.
+Exemplo: o exercício com id "agachamento-livre" usa o arquivo agachamento-livre.gif.
+
+Rode "npm run verificar" na raiz do projeto para ver quais GIFs ainda faltam.
+Veja o README.md para mais detalhes (tamanho recomendado e direitos de uso).
